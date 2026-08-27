@@ -25,18 +25,18 @@ A Quack script is just a plain text file — the `.gde` extension is a
 convention, not a requirement.
 
 Create a file called `hello.gde`:
-
+```
 let name = "GoldDuck";
 quack("Hello, " + name + "!\n");
-
+```
 Run it:
 
 quack hello.gde
 
 You should see:
-
+```
 Hello, GoldDuck!
-
+```
 ## Why it works this way
 
 - `let` creates a variable. Quack figures out the type (int, float,
