@@ -6,7 +6,17 @@ Output:
 ```
 hello world
 ```
-Example two:
+# Example two:
 ```
-wait
+let x;
+
+quack("What is your name?: ");
+gin(x);
+quack("hello ");
+quack(x);
+```
+Output:
+```
+What is your name?: Mohammad
+hello Mohammad
 ```
