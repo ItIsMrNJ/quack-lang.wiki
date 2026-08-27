@@ -5,10 +5,10 @@ Before jumping into code, this page explains *why* each piece works the
 way it does — then shows you how to use it.
 
 ## Get the code
-
+```
 git clone https://github.com/ItIsMrNJ/quack-lang.git
 cd quack-lang/src
-
+```
 ## Compile it
 
 You need a C++17 compiler. On most systems:
@@ -30,9 +30,9 @@ let name = "GoldDuck";
 quack("Hello, " + name + "!\n");
 ```
 Run it:
-
+```
 quack hello.gde
-
+```
 You should see:
 ```
 Hello, GoldDuck!
