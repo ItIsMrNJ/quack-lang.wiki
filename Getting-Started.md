@@ -12,13 +12,13 @@ cd quack-lang/src
 ## Compile it
 
 You need a C++17 compiler. On most systems:
-
+```
 g++ -std=c++17 -o quack quack.cpp
-
+```
 On Windows, if you want a `.exe` with no external DLL dependencies:
-
+```
 g++ -std=c++17 -static -static-libgcc -static-libstdc++ -o quack.exe quack.cpp
-
+```
 ## Your first script
 
 A Quack script is just a plain text file — the `.gde` extension is a
