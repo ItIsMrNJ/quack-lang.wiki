@@ -5,38 +5,50 @@ Before jumping into code, this page explains *why* each piece works the
 way it does — then shows you how to use it.
 
 ## Get the code
-```
+
+```bash
 git clone https://github.com/ItIsMrNJ/quack-lang.git
 cd quack-lang/src
 ```
+
 ## Compile it
 
 You need a C++17 compiler. On most systems:
-```
+
+```bash
 g++ -std=c++17 -o quack quack.cpp
 ```
+
 On Windows, if you want a `.exe` with no external DLL dependencies:
-```
+
+```bash
 g++ -std=c++17 -static -static-libgcc -static-libstdc++ -o quack.exe quack.cpp
 ```
+
 ## Your first script
 
 A Quack script is just a plain text file — the `.gde` extension is a
 convention, not a requirement.
 
 Create a file called `hello.gde`:
+
 ```
 let name = "GoldDuck";
 quack("Hello, " + name + "!\n");
 ```
+
 Run it:
-```
+
+```bash
 quack hello.gde
 ```
+
 You should see:
+
 ```
 Hello, GoldDuck!
 ```
+
 ## Why it works this way
 
 - `let` creates a variable. Quack figures out the type (int, float,
